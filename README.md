@@ -1,10 +1,14 @@
 # Good Day Everyone
 
+---
+
 **SOLO HUMAN ELEMENT [S.H.E]**
 
 **R. Ubaashana**
 
 **Founder | Technical Documentation Engineer**
+
+---
 
 I design and develop structured technical documentation that helps people understand complex systems.
 
@@ -17,6 +21,7 @@ My weakness is **not settling for “good enough” — I always aim for the bes
 ## BIT • BYTE • BUFFER DOCUMENTS
 
 **Precision | Resolution | Integration**
+---
 
 This is my brand for technical documentations - I am the Founder.
 
