@@ -23,9 +23,9 @@ My weakness is **not settling for “good enough” — I always aim for the bes
 **Precision | Resolution | Integration**
 ---
 
-This is my brand for technical documentations - I am the Founder.
+This is my brand for technical documentations, and I am the Founder.
 
-The philosophy behind Bit.Byte.Buffer Documents is **Docs-as-Code** and **Information-as-Product**.
+The philosophy behind **BitByteBuffer Documents** is **Docs-as-Code** and **Information-as-Product**.
 
 Documentation should be **structured, maintainable, version-controlled, and designed around the people who need to use it.**
 
